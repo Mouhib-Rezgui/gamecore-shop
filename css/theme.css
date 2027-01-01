@@ -1,0 +1,36 @@
+/* RGB backlight theme: CSS only */
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap");
+@property --a { syntax:"<angle>"; inherits:false; initial-value:0deg; }
+:root { --rgb:conic-gradient(from var(--a),#ff2e88,#8b5cf6,#22d3ee,#a3ff12,#ffb020,#ff2e88); }
+@keyframes spin { to { --a:360deg; } }
+body { background:radial-gradient(circle at 10% 0,#8b5cf633,transparent 40%),radial-gradient(circle at 90% 40%,#22d3ee22,transparent 40%),var(--bg); }
+h1,h2,h3,.logo,.btn,.price,.keys { font-family:"Chakra Petch",Sora,sans-serif; }
+.topbar::after { content:""; position:absolute; inset:auto 0 -1px; height:2px; background:linear-gradient(90deg,#ff2e88,#8b5cf6,#22d3ee,#a3ff12,#ff2e88) 0/200% 100%; animation:flow 6s linear infinite; }
+@keyframes flow { to { background-position:200% 0; } }
+/* Buttons press down like keycaps */
+.btn-primary { border-radius:10px; box-shadow:0 5px 0 #4c2a99; }
+.btn-primary:hover { transform:translateY(-2px); box-shadow:0 7px 0 #4c2a99,0 0 24px #22d3ee88; }
+.btn-primary:active { transform:translateY(4px); box-shadow:0 1px 0 #4c2a99; }
+/* Hero: lit frame and neon floor */
+.jumbotron.hero { position:relative; isolation:isolate; overflow:hidden; border:3px solid transparent; background:linear-gradient(#10121c,#10121c) padding-box,var(--rgb) border-box; animation:spin 8s linear infinite; }
+.hero::before { content:""; position:absolute; z-index:-1; inset:55% -50% -10%; background:repeating-linear-gradient(90deg,#8b5cf655 0 1px,transparent 1px 60px),repeating-linear-gradient(#8b5cf655 0 1px,transparent 1px 36px); transform:perspective(300px) rotateX(55deg); }
+.hero h1 { text-shadow:0 0 30px #8b5cf699; }
+/* Keyboard that spells the shop name */
+.keys { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin:40px 0; }
+.keys b { display:grid; place-items:center; width:64px; height:64px; font-size:1.8rem; border-radius:12px; background:#1d2133; box-shadow:0 8px 0 #0d0f18,0 12px 22px #8b5cf6aa; transition:.12s; cursor:default; }
+.keys b:nth-child(3n+2) { box-shadow:0 8px 0 #0d0f18,0 12px 22px #22d3eeaa; }
+.keys b:nth-child(3n) { box-shadow:0 8px 0 #0d0f18,0 12px 22px #ff2e88aa; }
+.keys b:hover { transform:translateY(7px); box-shadow:0 1px 0 #0d0f18,0 0 30px #22d3ee; color:var(--cyan); }
+/* Cards light up all round on hover */
+.products .card:hover { background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--rgb) border-box; border-width:2px; animation:spin 3s linear infinite; }
+.ticker { transform:rotate(-1.5deg); background:linear-gradient(90deg,#8b5cf6,#22d3ee); margin:10px 0; }
+.ticker span { color:#08090d; font-weight:800; }
+.carousel,.banner,.detail img { box-shadow:0 0 50px #8b5cf644; }
+.modal:target .modal-content { animation:appear .3s; border:1px solid var(--cyan); box-shadow:0 0 60px #22d3ee55; }
+input:not([type=checkbox]):not([type=radio]):focus,select:focus,textarea:focus { outline:2px solid var(--cyan); box-shadow:0 0 16px #22d3ee88; }
+@media (prefers-reduced-motion:reduce) { *,*::after { animation:none !important; } }
+/* Fixes */
+h2, section { scroll-margin-top:90px; }
+.modal:target { overflow-y:auto; }
+.keys { gap:clamp(4px,1.2vw,10px); flex-wrap:nowrap; }
+.keys b { width:clamp(30px,8.5vw,64px); height:clamp(36px,8.5vw,64px); font-size:clamp(1rem,3.5vw,1.8rem); }

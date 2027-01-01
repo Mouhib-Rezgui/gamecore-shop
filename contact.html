@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | GameCore</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/student-b.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="index.html">Game<span>Core</span></a>
+  <input type="checkbox" id="menu" aria-label="Menu"><label for="menu">☰</label>
+  <nav><a href="index.html">Home</a><a href="products.html">Products</a><a class="active" href="contact.html">Contact</a><a href="cart.html">Cart</a></nav>
+</header>
+<main>
+<h1>Contact us</h1>
+<div class="info"><div class="card"><h5>Email</h5><p><a href="mailto:gamecore@gmail.com">gamecore@gmail.com</a></p></div><div class="card"><h5>Phone</h5><p>+216 71 234 567</p></div><div class="card"><h5>Address</h5><p>Tunis, Tunisia</p></div></div>
+<div class="split">
+<form class="card box" action="contact.html#sent">
+<label for="name">Name</label><input id="name" type="text" required>
+<label for="email">Email</label><input id="email" type="email" required>
+<label for="topic">Subject</label><select id="topic" required><option value="">Choose a subject</option><option>Product question</option><option>My order</option><option>Other</option></select>
+<label for="msg">Message</label><textarea id="msg" rows="4" required></textarea>
+<button class="btn btn-primary">Send message</button>
+</form>
+<aside class="card box"><h5>Common questions</h5><details><summary>When will you reply?</summary><p>Within two days.</p></details><details><summary>Is delivery free?</summary><p>Yes, on orders above 150 TND.</p></details></aside>
+</div>
+<div class="modal" id="sent">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title">Thank you</h5><a class="close" href="#_" aria-label="Close">&times;</a></div>
+    <div class="modal-body">Your message was sent successfully.</div>
+    <div class="modal-footer"><a class="btn btn-primary" href="index.html">Back to home</a></div>
+  </div></div>
+</div>
+</main>
+<footer>
+  <p><a href="products.html">Products</a> · <a href="checkout.html">Checkout</a> · <a href="contact.html">Contact us</a></p>
+  <p>© 2027 GameCore. All rights reserved.</p>
+</footer>
+</body>
+</html>

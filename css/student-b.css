@@ -1,0 +1,175 @@
+/* Boxes for the cart and the forms */
+.box { max-width:700px; padding:28px; margin-bottom:24px; }
+.alert { max-width:700px; }
+table { width:100%; }
+th, td { padding:14px 8px; border-bottom:1px solid #ffffff1a; }
+input, textarea { width:100%; margin-bottom:18px; padding:10px 14px; border-radius:10px; border:1px solid #ffffff33; background:var(--bg); color:var(--text); }
+input:focus, textarea:focus { outline:none; border-color:var(--purple); box-shadow:0 0 0 3px #8b5cf655; }
+.box { overflow-x:auto; }
+.split { display:flex; flex-wrap:wrap; gap:24px; align-items:flex-start; }
+.split form { flex:2 1 320px; } .split aside { flex:1 1 260px; }
+.mini { width:48px; height:48px; object-fit:cover; border-radius:10px; margin-right:8px; }
+.photo { width:100%; border-radius:12px; margin-bottom:16px; }
+.steps { display:flex; gap:24px; margin-bottom:20px; color:var(--muted); } .steps b { color:var(--cyan); }
+/* Contact */
+.info { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-bottom:24px; }
+.info .card { padding:20px; }
+select { width:100%; margin-bottom:18px; padding:10px; border-radius:10px; background:var(--bg); color:var(--text); border:1px solid #ffffff33; }
+details { padding:10px 0; border-bottom:1px solid #ffffff1a; } summary { cursor:pointer; }
+.name { flex:1; } .name small { display:block; color:var(--cyan); }
+.on { display:none; }
+.total { font-size:1.4rem; font-weight:700; margin-top:16px; } .total::after { content:counter(items) " items · " counter(total) " TND"; color:var(--cyan); }
+.picker { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:16px; }
+.pick img { height:130px; object-fit:cover; } .pick div { padding:14px; } .pick b, .pick div > span { display:block; } .pick label { margin:8px 0 0; cursor:pointer; }
+/* Cart: + and - from 1 to 100, CSS counters work out the total */
+.cart { counter-reset:items total; }
+.add, .step input { position:absolute; opacity:0; width:1px; margin:0; padding:0; }
+.line { display:none; flex-wrap:wrap; align-items:center; gap:12px; padding:12px 0; border-bottom:1px solid #ffffff1a; counter-increment:items var(--q,1) total calc(var(--q,1) * var(--p)); }
+.step span { display:none; align-items:center; gap:6px; }
+.step input:checked + span { display:inline-flex; }
+.step input:focus-visible + span { outline:2px solid var(--cyan); }
+.step label, .step i { width:34px; line-height:34px; margin:0; text-align:center; font-style:normal; border:1px solid #ffffff33; border-radius:8px; cursor:pointer; user-select:none; }
+.step label:hover { border-color:var(--cyan); }
+.step i { opacity:.35; cursor:default; }
+.step b { min-width:36px; text-align:center; }
+.del { margin:0; cursor:pointer; color:var(--muted); text-decoration:underline; }
+.re { display:none; }
+.line:has([value="1"]:checked) { --q:1; }
+.line:has([value="2"]:checked) { --q:2; }
+.line:has([value="3"]:checked) { --q:3; }
+.line:has([value="4"]:checked) { --q:4; }
+.line:has([value="5"]:checked) { --q:5; }
+.line:has([value="6"]:checked) { --q:6; }
+.line:has([value="7"]:checked) { --q:7; }
+.line:has([value="8"]:checked) { --q:8; }
+.line:has([value="9"]:checked) { --q:9; }
+.line:has([value="10"]:checked) { --q:10; }
+.line:has([value="11"]:checked) { --q:11; }
+.line:has([value="12"]:checked) { --q:12; }
+.line:has([value="13"]:checked) { --q:13; }
+.line:has([value="14"]:checked) { --q:14; }
+.line:has([value="15"]:checked) { --q:15; }
+.line:has([value="16"]:checked) { --q:16; }
+.line:has([value="17"]:checked) { --q:17; }
+.line:has([value="18"]:checked) { --q:18; }
+.line:has([value="19"]:checked) { --q:19; }
+.line:has([value="20"]:checked) { --q:20; }
+.line:has([value="21"]:checked) { --q:21; }
+.line:has([value="22"]:checked) { --q:22; }
+.line:has([value="23"]:checked) { --q:23; }
+.line:has([value="24"]:checked) { --q:24; }
+.line:has([value="25"]:checked) { --q:25; }
+.line:has([value="26"]:checked) { --q:26; }
+.line:has([value="27"]:checked) { --q:27; }
+.line:has([value="28"]:checked) { --q:28; }
+.line:has([value="29"]:checked) { --q:29; }
+.line:has([value="30"]:checked) { --q:30; }
+.line:has([value="31"]:checked) { --q:31; }
+.line:has([value="32"]:checked) { --q:32; }
+.line:has([value="33"]:checked) { --q:33; }
+.line:has([value="34"]:checked) { --q:34; }
+.line:has([value="35"]:checked) { --q:35; }
+.line:has([value="36"]:checked) { --q:36; }
+.line:has([value="37"]:checked) { --q:37; }
+.line:has([value="38"]:checked) { --q:38; }
+.line:has([value="39"]:checked) { --q:39; }
+.line:has([value="40"]:checked) { --q:40; }
+.line:has([value="41"]:checked) { --q:41; }
+.line:has([value="42"]:checked) { --q:42; }
+.line:has([value="43"]:checked) { --q:43; }
+.line:has([value="44"]:checked) { --q:44; }
+.line:has([value="45"]:checked) { --q:45; }
+.line:has([value="46"]:checked) { --q:46; }
+.line:has([value="47"]:checked) { --q:47; }
+.line:has([value="48"]:checked) { --q:48; }
+.line:has([value="49"]:checked) { --q:49; }
+.line:has([value="50"]:checked) { --q:50; }
+.line:has([value="51"]:checked) { --q:51; }
+.line:has([value="52"]:checked) { --q:52; }
+.line:has([value="53"]:checked) { --q:53; }
+.line:has([value="54"]:checked) { --q:54; }
+.line:has([value="55"]:checked) { --q:55; }
+.line:has([value="56"]:checked) { --q:56; }
+.line:has([value="57"]:checked) { --q:57; }
+.line:has([value="58"]:checked) { --q:58; }
+.line:has([value="59"]:checked) { --q:59; }
+.line:has([value="60"]:checked) { --q:60; }
+.line:has([value="61"]:checked) { --q:61; }
+.line:has([value="62"]:checked) { --q:62; }
+.line:has([value="63"]:checked) { --q:63; }
+.line:has([value="64"]:checked) { --q:64; }
+.line:has([value="65"]:checked) { --q:65; }
+.line:has([value="66"]:checked) { --q:66; }
+.line:has([value="67"]:checked) { --q:67; }
+.line:has([value="68"]:checked) { --q:68; }
+.line:has([value="69"]:checked) { --q:69; }
+.line:has([value="70"]:checked) { --q:70; }
+.line:has([value="71"]:checked) { --q:71; }
+.line:has([value="72"]:checked) { --q:72; }
+.line:has([value="73"]:checked) { --q:73; }
+.line:has([value="74"]:checked) { --q:74; }
+.line:has([value="75"]:checked) { --q:75; }
+.line:has([value="76"]:checked) { --q:76; }
+.line:has([value="77"]:checked) { --q:77; }
+.line:has([value="78"]:checked) { --q:78; }
+.line:has([value="79"]:checked) { --q:79; }
+.line:has([value="80"]:checked) { --q:80; }
+.line:has([value="81"]:checked) { --q:81; }
+.line:has([value="82"]:checked) { --q:82; }
+.line:has([value="83"]:checked) { --q:83; }
+.line:has([value="84"]:checked) { --q:84; }
+.line:has([value="85"]:checked) { --q:85; }
+.line:has([value="86"]:checked) { --q:86; }
+.line:has([value="87"]:checked) { --q:87; }
+.line:has([value="88"]:checked) { --q:88; }
+.line:has([value="89"]:checked) { --q:89; }
+.line:has([value="90"]:checked) { --q:90; }
+.line:has([value="91"]:checked) { --q:91; }
+.line:has([value="92"]:checked) { --q:92; }
+.line:has([value="93"]:checked) { --q:93; }
+.line:has([value="94"]:checked) { --q:94; }
+.line:has([value="95"]:checked) { --q:95; }
+.line:has([value="96"]:checked) { --q:96; }
+.line:has([value="97"]:checked) { --q:97; }
+.line:has([value="98"]:checked) { --q:98; }
+.line:has([value="99"]:checked) { --q:99; }
+.line:has([value="100"]:checked) { --q:100; }
+.line:has([value="0"]:checked) { display:none !important; }
+main:has(#add0:is(:checked,:target), :is(#set2,#set3,#set6,#set7,#set10,#set11,#set14,#set15):target) .l0 { display:flex; } main:has(#add0:is(:checked,:target), :is(#set2,#set3,#set6,#set7,#set10,#set11,#set14,#set15):target) label[for=add0] .on { display:inline; } main:has(#add0:is(:checked,:target), :is(#set2,#set3,#set6,#set7,#set10,#set11,#set14,#set15):target) label[for=add0] .off { display:none; } main:has(#add0:focus-visible) label[for=add0] { outline:2px solid #fff; }
+main:has(#c0-0:checked) label[for=add0] { display:none; } main:has(#c0-0:checked) .re0 { display:inline-block; }
+main:has(#add1:is(:checked,:target)) .l1 { display:flex; } main:has(#add1:is(:checked,:target)) label[for=add1] .on { display:inline; } main:has(#add1:is(:checked,:target)) label[for=add1] .off { display:none; } main:has(#add1:focus-visible) label[for=add1] { outline:2px solid #fff; }
+main:has(#c1-0:checked) label[for=add1] { display:none; } main:has(#c1-0:checked) .re1 { display:inline-block; }
+main:has(#add2:is(:checked,:target)) .l2 { display:flex; } main:has(#add2:is(:checked,:target)) label[for=add2] .on { display:inline; } main:has(#add2:is(:checked,:target)) label[for=add2] .off { display:none; } main:has(#add2:focus-visible) label[for=add2] { outline:2px solid #fff; }
+main:has(#c2-0:checked) label[for=add2] { display:none; } main:has(#c2-0:checked) .re2 { display:inline-block; }
+main:has(#add3:is(:checked,:target)) .l3 { display:flex; } main:has(#add3:is(:checked,:target)) label[for=add3] .on { display:inline; } main:has(#add3:is(:checked,:target)) label[for=add3] .off { display:none; } main:has(#add3:focus-visible) label[for=add3] { outline:2px solid #fff; }
+main:has(#c3-0:checked) label[for=add3] { display:none; } main:has(#c3-0:checked) .re3 { display:inline-block; }
+main:has(#add4:is(:checked,:target)) .l4 { display:flex; } main:has(#add4:is(:checked,:target)) label[for=add4] .on { display:inline; } main:has(#add4:is(:checked,:target)) label[for=add4] .off { display:none; } main:has(#add4:focus-visible) label[for=add4] { outline:2px solid #fff; }
+main:has(#c4-0:checked) label[for=add4] { display:none; } main:has(#c4-0:checked) .re4 { display:inline-block; }
+main:has(#add5:is(:checked,:target)) .l5 { display:flex; } main:has(#add5:is(:checked,:target)) label[for=add5] .on { display:inline; } main:has(#add5:is(:checked,:target)) label[for=add5] .off { display:none; } main:has(#add5:focus-visible) label[for=add5] { outline:2px solid #fff; }
+main:has(#c5-0:checked) label[for=add5] { display:none; } main:has(#c5-0:checked) .re5 { display:inline-block; }
+main:has(#add6:is(:checked,:target), :is(#set4,#set5,#set6,#set7,#set12,#set13,#set14,#set15):target) .l6 { display:flex; } main:has(#add6:is(:checked,:target), :is(#set4,#set5,#set6,#set7,#set12,#set13,#set14,#set15):target) label[for=add6] .on { display:inline; } main:has(#add6:is(:checked,:target), :is(#set4,#set5,#set6,#set7,#set12,#set13,#set14,#set15):target) label[for=add6] .off { display:none; } main:has(#add6:focus-visible) label[for=add6] { outline:2px solid #fff; }
+main:has(#c6-0:checked) label[for=add6] { display:none; } main:has(#c6-0:checked) .re6 { display:inline-block; }
+main:has(#add7:is(:checked,:target)) .l7 { display:flex; } main:has(#add7:is(:checked,:target)) label[for=add7] .on { display:inline; } main:has(#add7:is(:checked,:target)) label[for=add7] .off { display:none; } main:has(#add7:focus-visible) label[for=add7] { outline:2px solid #fff; }
+main:has(#c7-0:checked) label[for=add7] { display:none; } main:has(#c7-0:checked) .re7 { display:inline-block; }
+main:has(#add8:is(:checked,:target)) .l8 { display:flex; } main:has(#add8:is(:checked,:target)) label[for=add8] .on { display:inline; } main:has(#add8:is(:checked,:target)) label[for=add8] .off { display:none; } main:has(#add8:focus-visible) label[for=add8] { outline:2px solid #fff; }
+main:has(#c8-0:checked) label[for=add8] { display:none; } main:has(#c8-0:checked) .re8 { display:inline-block; }
+main:has(#add9:is(:checked,:target)) .l9 { display:flex; } main:has(#add9:is(:checked,:target)) label[for=add9] .on { display:inline; } main:has(#add9:is(:checked,:target)) label[for=add9] .off { display:none; } main:has(#add9:focus-visible) label[for=add9] { outline:2px solid #fff; }
+main:has(#c9-0:checked) label[for=add9] { display:none; } main:has(#c9-0:checked) .re9 { display:inline-block; }
+main:has(#add10:is(:checked,:target)) .l10 { display:flex; } main:has(#add10:is(:checked,:target)) label[for=add10] .on { display:inline; } main:has(#add10:is(:checked,:target)) label[for=add10] .off { display:none; } main:has(#add10:focus-visible) label[for=add10] { outline:2px solid #fff; }
+main:has(#c10-0:checked) label[for=add10] { display:none; } main:has(#c10-0:checked) .re10 { display:inline-block; }
+main:has(#add11:is(:checked,:target)) .l11 { display:flex; } main:has(#add11:is(:checked,:target)) label[for=add11] .on { display:inline; } main:has(#add11:is(:checked,:target)) label[for=add11] .off { display:none; } main:has(#add11:focus-visible) label[for=add11] { outline:2px solid #fff; }
+main:has(#c11-0:checked) label[for=add11] { display:none; } main:has(#c11-0:checked) .re11 { display:inline-block; }
+main:has(#add12:is(:checked,:target)) .l12 { display:flex; } main:has(#add12:is(:checked,:target)) label[for=add12] .on { display:inline; } main:has(#add12:is(:checked,:target)) label[for=add12] .off { display:none; } main:has(#add12:focus-visible) label[for=add12] { outline:2px solid #fff; }
+main:has(#c12-0:checked) label[for=add12] { display:none; } main:has(#c12-0:checked) .re12 { display:inline-block; }
+main:has(#add13:is(:checked,:target)) .l13 { display:flex; } main:has(#add13:is(:checked,:target)) label[for=add13] .on { display:inline; } main:has(#add13:is(:checked,:target)) label[for=add13] .off { display:none; } main:has(#add13:focus-visible) label[for=add13] { outline:2px solid #fff; }
+main:has(#c13-0:checked) label[for=add13] { display:none; } main:has(#c13-0:checked) .re13 { display:inline-block; }
+main:has(#add14:is(:checked,:target), :is(#set1,#set3,#set5,#set7,#set9,#set11,#set13,#set15):target) .l14 { display:flex; } main:has(#add14:is(:checked,:target), :is(#set1,#set3,#set5,#set7,#set9,#set11,#set13,#set15):target) label[for=add14] .on { display:inline; } main:has(#add14:is(:checked,:target), :is(#set1,#set3,#set5,#set7,#set9,#set11,#set13,#set15):target) label[for=add14] .off { display:none; } main:has(#add14:focus-visible) label[for=add14] { outline:2px solid #fff; }
+main:has(#c14-0:checked) label[for=add14] { display:none; } main:has(#c14-0:checked) .re14 { display:inline-block; }
+main:has(#add15:is(:checked,:target)) .l15 { display:flex; } main:has(#add15:is(:checked,:target)) label[for=add15] .on { display:inline; } main:has(#add15:is(:checked,:target)) label[for=add15] .off { display:none; } main:has(#add15:focus-visible) label[for=add15] { outline:2px solid #fff; }
+main:has(#c15-0:checked) label[for=add15] { display:none; } main:has(#c15-0:checked) .re15 { display:inline-block; }
+main:has(#add16:is(:checked,:target)) .l16 { display:flex; } main:has(#add16:is(:checked,:target)) label[for=add16] .on { display:inline; } main:has(#add16:is(:checked,:target)) label[for=add16] .off { display:none; } main:has(#add16:focus-visible) label[for=add16] { outline:2px solid #fff; }
+main:has(#c16-0:checked) label[for=add16] { display:none; } main:has(#c16-0:checked) .re16 { display:inline-block; }
+main:has(#add17:is(:checked,:target), :is(#set8,#set9,#set10,#set11,#set12,#set13,#set14,#set15):target) .l17 { display:flex; } main:has(#add17:is(:checked,:target), :is(#set8,#set9,#set10,#set11,#set12,#set13,#set14,#set15):target) label[for=add17] .on { display:inline; } main:has(#add17:is(:checked,:target), :is(#set8,#set9,#set10,#set11,#set12,#set13,#set14,#set15):target) label[for=add17] .off { display:none; } main:has(#add17:focus-visible) label[for=add17] { outline:2px solid #fff; }
+main:has(#c17-0:checked) label[for=add17] { display:none; } main:has(#c17-0:checked) .re17 { display:inline-block; }
+main:is(:has(#add0:is(:checked,:target), :is(#set2,#set3,#set6,#set7,#set10,#set11,#set14,#set15):target):not(:has(#c0-0:checked)), :has(#add1:is(:checked,:target)):not(:has(#c1-0:checked)), :has(#add2:is(:checked,:target)):not(:has(#c2-0:checked)), :has(#add3:is(:checked,:target)):not(:has(#c3-0:checked)), :has(#add4:is(:checked,:target)):not(:has(#c4-0:checked)), :has(#add5:is(:checked,:target)):not(:has(#c5-0:checked)), :has(#add6:is(:checked,:target), :is(#set4,#set5,#set6,#set7,#set12,#set13,#set14,#set15):target):not(:has(#c6-0:checked)), :has(#add7:is(:checked,:target)):not(:has(#c7-0:checked)), :has(#add8:is(:checked,:target)):not(:has(#c8-0:checked)), :has(#add9:is(:checked,:target)):not(:has(#c9-0:checked)), :has(#add10:is(:checked,:target)):not(:has(#c10-0:checked)), :has(#add11:is(:checked,:target)):not(:has(#c11-0:checked)), :has(#add12:is(:checked,:target)):not(:has(#c12-0:checked)), :has(#add13:is(:checked,:target)):not(:has(#c13-0:checked)), :has(#add14:is(:checked,:target), :is(#set1,#set3,#set5,#set7,#set9,#set11,#set13,#set15):target):not(:has(#c14-0:checked)), :has(#add15:is(:checked,:target)):not(:has(#c15-0:checked)), :has(#add16:is(:checked,:target)):not(:has(#c16-0:checked)), :has(#add17:is(:checked,:target), :is(#set8,#set9,#set10,#set11,#set12,#set13,#set14,#set15):target):not(:has(#c17-0:checked))) .empty { display:none; }
+main:not(:is(:has(#add0:is(:checked,:target), :is(#set2,#set3,#set6,#set7,#set10,#set11,#set14,#set15):target):not(:has(#c0-0:checked)), :has(#add1:is(:checked,:target)):not(:has(#c1-0:checked)), :has(#add2:is(:checked,:target)):not(:has(#c2-0:checked)), :has(#add3:is(:checked,:target)):not(:has(#c3-0:checked)), :has(#add4:is(:checked,:target)):not(:has(#c4-0:checked)), :has(#add5:is(:checked,:target)):not(:has(#c5-0:checked)), :has(#add6:is(:checked,:target), :is(#set4,#set5,#set6,#set7,#set12,#set13,#set14,#set15):target):not(:has(#c6-0:checked)), :has(#add7:is(:checked,:target)):not(:has(#c7-0:checked)), :has(#add8:is(:checked,:target)):not(:has(#c8-0:checked)), :has(#add9:is(:checked,:target)):not(:has(#c9-0:checked)), :has(#add10:is(:checked,:target)):not(:has(#c10-0:checked)), :has(#add11:is(:checked,:target)):not(:has(#c11-0:checked)), :has(#add12:is(:checked,:target)):not(:has(#c12-0:checked)), :has(#add13:is(:checked,:target)):not(:has(#c13-0:checked)), :has(#add14:is(:checked,:target), :is(#set1,#set3,#set5,#set7,#set9,#set11,#set13,#set15):target):not(:has(#c14-0:checked)), :has(#add15:is(:checked,:target)):not(:has(#c15-0:checked)), :has(#add16:is(:checked,:target)):not(:has(#c16-0:checked)), :has(#add17:is(:checked,:target), :is(#set8,#set9,#set10,#set11,#set12,#set13,#set14,#set15):target):not(:has(#c17-0:checked)))) a.btn[href="checkout.html"] { display:none; }

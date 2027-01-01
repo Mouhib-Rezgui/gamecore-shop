@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | GameCore</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/student-b.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="index.html">Game<span>Core</span></a>
+  <input type="checkbox" id="menu" aria-label="Menu"><label for="menu">☰</label>
+  <nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="contact.html">Contact</a><a href="cart.html">Cart</a></nav>
+</header>
+<main>
+<h1>Checkout</h1>
+<div class="steps"><a href="cart.html">1. Cart</a><b>2. Details</b><span>3. Done</span></div>
+<div class="split">
+<form class="card box" action="checkout.html#done">
+  <label for="name">Full name</label>
+  <input id="name" type="text" required>
+  <label for="phone">Phone</label>
+  <input id="phone" type="tel" pattern="[0-9+ ]{8,15}" title="8 to 15 digits" required>
+  <label for="address">Address</label>
+  <input id="address" type="text" required>
+  <button class="btn btn-primary">Place order</button>
+</form>
+<aside class="card box"><h5>Delivery</h5><p>Free on orders above 150 TND.</p><a href="cart.html">Back to cart</a></aside>
+</div>
+<div class="modal" id="done">
+  <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title">Order placed</h5><a class="close" href="#_" aria-label="Close">&times;</a></div>
+    <div class="modal-body">Your order was placed successfully.</div>
+    <div class="modal-footer"><a class="btn btn-primary" href="index.html">Back to home</a></div>
+  </div></div>
+</div>
+</main>
+<footer>
+  <p><a href="products.html">Products</a> · <a href="checkout.html">Checkout</a> · <a href="contact.html">Contact us</a></p>
+  <p>© 2027 GameCore. All rights reserved.</p>
+</footer>
+</body>
+</html>
